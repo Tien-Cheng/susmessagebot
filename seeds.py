@@ -13,6 +13,7 @@ examples = [
     ("Check out this open source project: https://github.com/0mgABear/susmessagebot", "SAFE"),
     ("https://github.com/0mgABear/susmessagebot", "SAFE"),
     ("Looking for 1–3 people for remote earnings . Everything can be done from your phone. Income — €1,500 per week. Message 👉 @realewan", "BAN")
+    ("🚀 URGENT: $SOLONA MOONING SOON!! 🚀\n\nDon't miss the next 1000x gem! 💎 We are launching the OFFICIAL $MEGA-Airdrop for all early holders. 🌕\n\n💰 Current Price: $0.0000041\n📈 Target: $0.10 (Easy 100x!!)\n\nWhy $MEGA?\n\nBurned Liquidity 🔥\n\nNo Dev Wallets 🚫\n\nCommunity Driven 🤝\n\nAudit Passed by Certik (unverified) ✅\n\nCLAIM YOUR FREE 50,000 TOKENS NOW:\n👉 hxttp://bit.ly/crypto-moon-99 👈", "BAN"),
 ]
 
     ('i can send it if u want?', "SAFE"),
